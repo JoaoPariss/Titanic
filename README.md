@@ -16,17 +16,17 @@
 - Ticket: ticket do passageiro;<br>
 - Fare: tarifa do passageiro;<br>
 - Cabin: cabine do passageiro;<br>
-- Embarked: o porto de embarcação, sendo: C = Cherbourg, Q = Queenstown, S = Southampton.<br>
+- Embarked: o porto de embarcação, sendo: C = Cherbourg, Q = Queenstown, S = Southampton.
 
 ## Modelo escolhido: XGBoost com e sem ajuste de hiperparâmetros
 
 ## Etapas
 
 ### 1. Visualização e tratamento de dados:<br>
-- Verificação dos tipos de dados<br>
-- Verificação da distribuição dos dados<br>
-- Tratamento de dados ausentes<br>
-- Tratamento de variáveis categóricas<br>
+- Verificação dos tipos de dados;<br>
+- Verificação da distribuição dos dados;<br>
+- Tratamento de dados ausentes;<br>
+- Tratamento de variáveis categóricas.
 
 ### 2. Separação entre x_train, y_train e x_test
 
@@ -35,12 +35,12 @@
 ### 4. Padronização de x_train e x_test, utilizando o StandardScaler
 
 ### 5. Modelo 1:
-- No modelo 1 foi aplicado o XGBoost sem ajuste de hiperparâmetros<br>
+- No modelo 1 foi aplicado o XGBoost sem ajuste de hiperparâmetros;<br>
 - Ao submeter os resultados no Kaggle foi possível obter um score de 0.75119.<br>
 
 ### 6. Modelo 2:
-- Nesse modelo foi aplicado o XGBoost, com ajuste de hiperparâmetros<br><br>
-- Foi utilizado o GridSearch para encontrar os melhores parâmetros<br>
+- Nesse modelo foi aplicado o XGBoost, com ajuste de hiperparâmetros;<br>
+- Foi utilizado o GridSearch para encontrar os melhores parâmetros;<br>
 - Melhores parâmetros encontrados:<br>
 - colsample_bylevel: 0.8;<br>
 - colsample_bytree: 0.8;<br>
@@ -54,7 +54,7 @@
 - scale_pos_weight: 1;<br>
 - subsample: 0.6;<br>
 
-###7. Resultados:
+### 7. Resultados:
 O modelo com o ajuste de hiperparâmetros obteve uma melhora no score, de 0.75119 para 0.75837. Demonstrando maior capacidade de generalização e redução de overfitting em relação ao modelo inicial
 
 ## Conclusão:

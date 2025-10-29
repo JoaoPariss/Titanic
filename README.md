@@ -55,7 +55,7 @@
 - subsample: 0.6;<br>
 
 ### 7. Resultados:
-O modelo com o ajuste de hiperparâmetros obteve uma melhora no score, de 0.75119 para 0.75837. Demonstrando maior capacidade de generalização e redução de overfitting em relação ao modelo inicial
+O modelo 2, com o ajuste de hiperparâmetros, obteve uma melhora no score, de 0.75119 para 0.75837. Demonstrando maior capacidade de generalização e redução de overfitting em relação ao modelo inicial.
 
 ## Conclusão:
 O modelo XGBoost mostrou-se eficaz e robusto para o problema de classificação de sobrevivência no Titanic.<br>
